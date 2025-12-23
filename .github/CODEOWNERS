@@ -1,0 +1,8 @@
+# Default code owners for all files
+* @kit-foundry/core-team
+
+# Critical configuration files
+/.github/ @kit-foundry/core-team
+/pyproject.toml @kit-foundry/core-team
+/package.json @kit-foundry/core-team
+/pubspec.yaml @kit-foundry/core-team
